@@ -33,10 +33,10 @@ With the virtualenv activated, run `pip3 install -r requirements.txt` to install
 Login to MySQL by running `mysql -u root -p`, then entering `root` as the password and hitting enter. Create the Go database with the command `CREATE DATABASE go;`
 
 Exit MySQL, then run the following commands:
-
-   python3 go/manage.py makemigrations
-   python3 go/manage.py migrate
-
+```
+python3 go/manage.py makemigrations
+python3 go/manage.py migrate
+```
 This will run the database migrations, which setup the MySQL database to the proper state.
 
 ### 6. Run Go!
