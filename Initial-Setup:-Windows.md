@@ -14,7 +14,7 @@ Ensure python installed correctly by restarting Git Bash and running `python --v
 
 Next, install Virtualenv using pip, the Python package manager. Virtualenv lets us install dependencies for each project individually, instead of installing them system wide.
 
-   pip install virtualenv
+    pip install virtualenv
 
 
 ### 2. Clone Go
@@ -27,7 +27,7 @@ Run `cd go` to enter into the project directory.
 
 ### 3. Install dependencies
 
-In the `go` project directory, create a virtualenv by running the command `virtualenv .venv`. Next, activate it by running `source .venv/bin/activate` (if using Windows, run `source .venv/scripts/activate` instead). Always make sure to activate the virtualenv before starting work on Go. Deactivate at any time by running the `deactivate` command.
+In the `go` project directory, create a virtualenv by running the command `virtualenv .venv`. Next, activate it by running `source .venv/scripts/activate`. Always make sure to activate the virtualenv before starting work on Go. Deactivate at any time by running the `deactivate` command.
 
 With the virtualenv activated, run `pip install -r requirements.txt` to install the Python dependencies.
 
@@ -37,8 +37,10 @@ Open `cmd.exe` as an administrator and login to MySQL by running `mysql -u root 
 
 Exit `cmd.exe`, go back to Git Bash, and run the following commands:
 
-   python go/manage.py makemigrations
-   python go/manage.py migrate
+    python go/manage.py makemigrations
+    
+***
+python go/manage.py migrate
 
 This will run the database migrations, which setup the MySQL database to the proper state.
 
