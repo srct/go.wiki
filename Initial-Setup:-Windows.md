@@ -27,7 +27,7 @@ Run `cd go` to enter into the project directory.
 
 ### 3. Install dependencies
 
-In the `go` project directory, create a virtualenv by running the command `virtualenv .venv`. Next, activate it by running `source .venv/bin/activate` (if using Windows, run 'source .venv/scripts/activate' instead). Always make sure to activate the virtualenv before starting work on Go. Deactivate at any time by running the `deactivate` command.
+In the `go` project directory, create a virtualenv by running the command `virtualenv .venv`. Next, activate it by running `source .venv/bin/activate` (if using Windows, run `source .venv/scripts/activate` instead). Always make sure to activate the virtualenv before starting work on Go. Deactivate at any time by running the `deactivate` command.
 
 With the virtualenv activated, run `pip install -r requirements.txt` to install the Python dependencies.
 
