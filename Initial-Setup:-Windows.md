@@ -38,9 +38,7 @@ Open `cmd.exe` as an administrator and login to MySQL by running `mysql -u root 
 Exit `cmd.exe`, go back to Git Bash, and run the following commands:
 
     python go/manage.py makemigrations
-    
-***
-python go/manage.py migrate
+    python go/manage.py migrate
 
 This will run the database migrations, which setup the MySQL database to the proper state.
 
