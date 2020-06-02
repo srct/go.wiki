@@ -1,6 +1,6 @@
 Do you produce a lot of digital content that you wish to share all over campus? Flyers, signs and other printed media are great for spreading word, but you can get stuck with links that are hard to type and hard to remember. There are many popular services that offer to shorten URLs for you, but it's really hard to add a personal touch to those links. Go is here to solve those problems.
 
-Our GOal is to provide a featureful, easy to use application that will allow university affiliated organizations to better share digital resources.
+Our goal is to provide a featureful, easy-to-use application that will allow university affiliated organizations to better share digital resources.
 
 
 ## Advantages of Go over other popular URL shorteners:
