@@ -33,7 +33,14 @@ With the virtualenv activated, run `pip install -r requirements.txt` to install 
 
 ### 5. Setup database
 
-Open `cmd.exe` as an administrator and login to MySQL by running `mysql -u root -p`, then entering `root` as the password and hitting enter. Create the Go database with the command `CREATE DATABASE go;`
+Open `cmd.exe` as an administrator and login to MySQL by running `mysql -u root -p`, then entering `root` as the password and hitting enter. Run the following commands:
+```
+CREATE DATABASE go;
+CREATE USER 'go'@'localhost' IDENTIFIED BY 'go';
+GRANT ALL PRIVILEGES ON go.* TO 'go'@'localhost';
+FLUSH PRIVILEGES;
+```
+This will create the Go database and a corresponding user which is then granted the appropriate privileges.
 
 Exit `cmd.exe`, go back to Git Bash, and run the following commands:
 
